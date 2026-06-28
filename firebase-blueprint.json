@@ -1,0 +1,43 @@
+{
+  "collections": {
+    "users": {
+      "documentId": "uid",
+      "fields": {
+        "uid": "string",
+        "email": "string",
+        "createdAt": "timestamp"
+      }
+    },
+    "day_logs": {
+      "documentId": "logId",
+      "fields": {
+        "userId": "string",
+        "dayIndex": "number",
+        "dateStr": "string",
+        "habits": "map",
+        "readingBook": "string",
+        "readingNote": "string",
+        "sketchImage": "string",
+        "sketchType": "string",
+        "designNote": "string",
+        "designImage": "string",
+        "observationNote": "string",
+        "reflectionJournal": "map",
+        "workforceNote": "string",
+        "isCompleted": "boolean",
+        "createdAt": "timestamp"
+      }
+    },
+    "weekly_logs": {
+      "documentId": "weekId",
+      "fields": {
+        "userId": "string",
+        "weekIndex": "number",
+        "projectNotes": "string",
+        "projectImage": "string",
+        "score": "number",
+        "createdAt": "timestamp"
+      }
+    }
+  }
+}

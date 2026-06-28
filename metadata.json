@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Architect Growth Tracker",
+  "description": "A minimalist, Swiss-designed 90-day morning habit tracker, workspace, and digital sketchbook tailored for architecture students and early-career architects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
